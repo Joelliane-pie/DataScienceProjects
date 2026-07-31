@@ -4,16 +4,16 @@ using namespace std;
 
 int main(){
     //Declare variables
-    string name;
-    int age;
+    string name_of_user;
+    int age_of_user;
     char gender;
     bool is_student;
     float weight;
     double height;
 
     //Initialize variables
-    name = "Joelliane Efua Serwaa Messah-Pie";
-    age = 19;
+    name_of_user = "Joelliane Efua Serwaa Messah-Pie";
+    age_of_user = 19;
     gender = 'F';
     is_student = true;
     weight = 55;
@@ -27,8 +27,8 @@ int main(){
     a = 10;
     b = 1000000;
 
-    cout << "Name: " << name << endl;
-    cout << "Age: " << age << endl; 
+    cout << "Name: " << name_of_user << endl;
+    cout << "Age: " << age_of_user << endl; 
     cout << "Gender: " << gender << endl;
     cout << "Is Student: " << is_student << endl;
     cout << "Weight: " << weight << " kg" << endl;
